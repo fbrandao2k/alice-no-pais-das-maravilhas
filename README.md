@@ -2,11 +2,18 @@
 
 Site do jogo *Alice no País das Maravilhas*, uma aventura gratuita em onze episódios, baseada no livro de Lewis Carroll (1865). Em português e em inglês.
 
-- **Site:** https://fbrandao2k.github.io/alice-no-pais-das-maravilhas/
-- **Jogar no navegador:** https://fbrandao2k.github.io/alice-no-pais-das-maravilhas/jogar/
-- **Baixar o jogo (Windows):** [AliceNoPaisDasMaravilhas-Windows.zip](https://github.com/fbrandao2k/alice-no-pais-das-maravilhas/releases/latest/download/AliceNoPaisDasMaravilhas-Windows.zip), na página de [versões](https://github.com/fbrandao2k/alice-no-pais-das-maravilhas/releases).
+*A free adventure in eleven episodes, based on Lewis Carroll's book (1865), in Portuguese and English.*
 
-*A free game in eleven episodes, based on Lewis Carroll's book, in Portuguese and English. [Play in the browser](https://fbrandao2k.github.io/alice-no-pais-das-maravilhas/jogar/?lang=en) or download it for Windows.*
+Criado pela Arcabrio Studio (Felipe Brandão). *Created by Arcabrio Studio (Felipe Brandão).*
+
+## Onde jogar / Where to play
+
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=io.github.fbrandao2k.alice
+- **Windows (Microsoft Store):** https://apps.microsoft.com/detail/9n5nnm13f1hb
+- **Navegador (itch.io) / Browser (itch.io):** https://fbrandao2k.itch.io/alice-no-pais-das-maravilhas
+- **Navegador (este site) / Browser (this site):** https://fbrandao2k.github.io/alice-no-pais-das-maravilhas/jogar/ ([in English](https://fbrandao2k.github.io/alice-no-pais-das-maravilhas/jogar/?lang=en))
+- **Windows (ZIP):** [AliceNoPaisDasMaravilhas-Windows.zip](https://github.com/fbrandao2k/alice-no-pais-das-maravilhas/releases/latest/download/AliceNoPaisDasMaravilhas-Windows.zip), na página de [versões](https://github.com/fbrandao2k/alice-no-pais-das-maravilhas/releases) / on the [releases](https://github.com/fbrandao2k/alice-no-pais-das-maravilhas/releases) page.
+- **Site:** https://fbrandao2k.github.io/alice-no-pais-das-maravilhas/
 
 ---
 
